@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ServiceIcon">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:background">@drawable/bg_service</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:src">@android:drawable/ic_menu_crop</item>
+    </style>
+
+</resources>
